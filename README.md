@@ -19,6 +19,23 @@ The triangulated mesh follows the contours of the head, trunk and limbs. The ske
   </picture>
 </a>
 
+## Shape parameters
+
+The individual shape vector **β** comprises 15 anatomical proportion coefficients (**α**), 6 muzzle coefficients, 36 regional surface coefficients and 3 population shape coefficients.
+
+| Indices in β | Count | Parameter group | Coefficients in template order |
+| --- | ---: | --- | --- |
+| 1–3 | 3 | Body proportions | Body half-width, body length, standing height |
+| 4–6 | 3 | Head proportions | Head length, head height, head width |
+| 7–10 | 4 | Trunk proportions | Chest width, chest depth, abdominal width, abdominal depth |
+| 11–12 | 2 | Limb proportions | Forelimb shank length, hindlimb shank length |
+| 13–15 | 3 | Chest, rump and neck | Lower chest contour, rump depth, neck length |
+| 16–21 | 6 | Muzzle shape | Nasal bridge height, lower jaw depth, muzzle-tip thickness, nasal width, forward projection of the lateral nasal margins, muzzle length |
+| 22–45 | 24 | Regional surface shape | Surface modes 1–4. Each mode has one coefficient per region, in the order trunk, neck, cranium, forelimbs, hindlimbs and tail. |
+| 46–48 | 3 | Population shape | The first three principal components of residual body shape variation across individuals |
+| 49–60 | 12 | Regional surface shape | Surface modes 5–6, each in the same six-region order |
+| **1–60** | **60** | **Full shape vector** | |
+
 ## Availability
 
 We will release the HU Sheep template in this repository immediately upon publication of the study.
